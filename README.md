@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# College App
+
+React website with Home, Gallery, Contact and About sections, composed in `src/App.js`.
+
+## Quick start
+
+```bash
+npm ci
+npm start
+```
+
+Open http://localhost:3000. Use `npm run build` for a production build.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
